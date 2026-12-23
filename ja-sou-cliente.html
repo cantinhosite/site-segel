@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- Tag do Google (Google Ads AW-18554529510): conta cliques no WhatsApp e na ligação -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18554529510"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18554529510');
+  /* Rótulo da conversão "Contato" (preencher quando vier do Google Ads, ex.: 'AW-18554529510/AbCdEf') */
+  var SEGEL_CONV = 'AW-18554529510/NtreCJ3cyrQdEObNvo9F';
+  function segelContato(tipo){
+    gtag('event', 'contato_' + tipo);
+    if (SEGEL_CONV) gtag('event', 'conversion', {'send_to': SEGEL_CONV, 'value': 1.0, 'currency': 'BRL'});
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var h = a.getAttribute('href');
+    if (h.indexOf('wa.me') > -1) segelContato('whatsapp');
+    else if (h.indexOf('tel:') === 0) segelContato('ligacao');
+  }, true);
+  document.addEventListener('submit', function(){ segelContato('formulario'); }, true);
+</script>
+<meta charset="utf-8">
+<script src="/origem.js"></script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0B2A4A">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Já é cliente Segel? Deixe seu sistema ainda melhor | Belém</title>
+<meta name="description" content="Para quem já tem câmeras, cerca elétrica ou alarme da Segel: câmera colorida à noite, nobreak, bateria, HD maior, mais câmeras e o Plano Segel Cuida. Belém-PA.">
+<link rel="canonical" href="https://segel.com.br/ja-sou-cliente.html">
+<meta property="og:title" content="Já é cliente Segel? Seu sistema pode ficar ainda melhor">
+<meta property="og:description" content="Câmera colorida à noite, nobreak, bateria, HD maior e mais proteção, com o padrão Segel que você já conhece.">
+<meta property="og:image" content="https://segel.com.br/img/cameras-monitor.jpg">
+<style>
+:root{--navy:#0B2A4A;--navy2:#143c6e;--gold:#ffc400;--gold2:#d9a400;--green:#25D366;--ink:#1b1f24;--muted:#5b6672;--bg:#f5f7fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
+section{padding:48px 0}
+h1,h2,h3{line-height:1.2;margin:0 0 12px}
+h2{font-size:clamp(1.4rem,3.3vw,1.9rem);color:var(--navy)}
+.btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;padding:14px 24px;border-radius:30px;text-decoration:none;box-shadow:0 4px 14px rgba(37,211,102,.35)}
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;max-width:1080px;margin:0 auto}
+.logo{font-weight:900;font-size:1.35rem;letter-spacing:.5px;text-decoration:none}
+.logo b{color:var(--gold)}
+.logo small{display:block;font-size:.62rem;font-weight:500;letter-spacing:1.5px;color:#cfd8e3}
+.top .acts{display:flex;gap:8px}
+.top .acts a{font-size:.9rem;font-weight:700;text-decoration:none;padding:8px 14px;border-radius:20px;background:rgba(255,255,255,.12)}
+.top .acts a.w{background:var(--green)}
+.hero{background:var(--navy);color:#fff;padding:56px 0 48px}
+.hero .tag{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:.8rem;padding:5px 12px;border-radius:20px;margin-bottom:16px}
+.hero h1{font-size:clamp(1.8rem,4.6vw,2.7rem)}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:1.1rem;color:#e6edf5;margin:0 0 24px}
+.prazo{background:var(--bg);border-left:5px solid var(--gold);border-radius:10px;padding:18px 20px}
+.prazo b{color:var(--navy)}
+.prazo ul{margin:8px 0 0;padding-left:20px}
+ol.dicas{padding:0;margin:0;list-style:none;counter-reset:d}
+ol.dicas li{counter-increment:d;position:relative;padding:14px 0 14px 52px;border-bottom:1px solid #e3e8ee}
+ol.dicas li::before{content:counter(d);position:absolute;left:0;top:12px;width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold);font-weight:900;display:flex;align-items:center;justify-content:center}
+ol.dicas b{color:var(--navy)}
+.bgsoft{background:var(--bg)}
+.servs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 22px rgba(11,42,74,.10);display:flex;flex-direction:column}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .b{padding:14px 16px 18px}
+.card h3{color:var(--navy);font-size:1.08rem}
+.card p{color:var(--muted);margin:0}
+.card .pill{display:inline-block;background:var(--gold);color:var(--navy);font-size:.72rem;font-weight:800;padding:3px 10px;border-radius:12px;margin-bottom:8px}
+.final{background:var(--navy);color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{color:#d6e0ea;max-width:640px;margin:0 auto 22px}
+.voltar{display:inline-block;margin-top:18px;color:var(--gold);font-weight:700;text-decoration:none}
+footer{background:#0e1e3a;color:#cfd8e3;padding:30px 0 100px;font-size:.93rem}
+footer a{color:var(--gold);text-decoration:none;font-weight:600}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px;background:rgba(11,42,74,.97)}
+.barra a{flex:1;text-align:center;padding:12px;border-radius:24px;font-weight:800;text-decoration:none;color:#fff;background:rgba(255,255,255,.14)}
+.barra a.w{background:var(--green)}
+@media(max-width:760px){.barra{display:flex}.top .acts{display:none}}
+.inclui{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px}
+.inclui div{background:#fff;border-radius:12px;padding:16px 18px;box-shadow:0 4px 16px rgba(11,42,74,.08)}
+.inclui b{display:block;color:var(--navy);margin-bottom:4px}
+.fotos-cuida{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:18px}
+.fotos-cuida figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 22px rgba(11,42,74,.10)}
+.fotos-cuida img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center top}
+.fotos-cuida img.esq{object-position:left center}
+.fotos-cuida figcaption{padding:12px 16px 16px;color:var(--muted);font-size:.95rem}
+.fotos-cuida figcaption b{display:block;color:var(--navy)}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <a class="logo" href="/">SEG<b>EL</b><small>SISTEMAS DE SEGURANÇA</small></a>
+    <div class="acts">
+      <a href="tel:+5591991256818">📞 Ligar</a>
+      <a class="w" href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20uma%20revis%C3%A3o%20para%20saber%20o%20que%20melhorar%20no%20meu%20sistema" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">Para quem já é cliente • Belém-PA</span>
+    <h1>Seu sistema está funcionando. <span>Ele pode ficar ainda melhor.</span></h1>
+    <p>Obrigado por confiar na Segel. Um sistema bem instalado dura anos, mas a tecnologia melhora e algumas peças vencem com o tempo, mesmo sem dar defeito. Aqui estão as melhorias que mais fazem diferença para quem já tem câmeras, cerca ou alarme.</p>
+    <a class="btn" href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20uma%20revis%C3%A3o%20para%20saber%20o%20que%20melhorar%20no%20meu%20sistema" target="_blank" rel="noopener">Quero saber o que melhorar no meu</a>
+  </div>
+</section>
+
+<section class="bgsoft">
+  <div class="wrap">
+    <h2>Confira em 1 minuto</h2>
+    <ol class="dicas">
+      <li><b>À noite a imagem fica preto e branco ou escura?</b> Já existe câmera que grava colorido.</li>
+      <li><b>Quando falta energia, as câmeras param de gravar?</b> Um nobreak resolve.</li>
+      <li><b>A central do alarme ou da cerca tem 3 anos ou mais?</b> Hora de testar a bateria.</li>
+      <li><b>O gravador guarda poucos dias?</b> Um HD maior guarda mais.</li>
+      <li><b>Tem algum canto da casa sem câmera?</b> Dá para colocar só o que falta.</li>
+    </ol>
+    <p style="margin-top:14px">Respondeu "sim" para alguma? Me chama no WhatsApp que eu explico o que fazer no seu sistema, sem compromisso.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O que dá para melhorar</h2>
+    <div class="servs">
+      <div class="card"><img src="img/cameras-monitor.jpg" alt="Imagem colorida à noite, Segel" loading="lazy"><div class="b"><span class="pill">Câmeras antigas</span><h3>Imagem colorida à noite</h3><p>Câmera com alguns anos mostra a noite em preto e branco. As câmeras coloridas mostram a cor da roupa e do carro, o que ajuda a reconhecer quem passou. Muitas vezes dá para aproveitar o cabo e trocar só a câmera mais importante.</p><p style="margin-top:10px"><a href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20ver%20a%20c%C3%A2mera%20colorida%20%C3%A0%20noite%20para%20o%20meu%20sistema" target="_blank" rel="noopener" style="color:#128C4A;font-weight:800;text-decoration:none">Quero saber →</a></p></div></div>
+      <div class="card"><img src="img/manutencao.jpg" alt="Nobreak e proteção contra surto, Segel" loading="lazy"><div class="b"><span class="pill">Época de chuva</span><h3>Nobreak e proteção contra surto</h3><p>Quando falta energia, o gravador desliga e as câmeras param de gravar justo quando a rua fica escura. O nobreak mantém tudo gravando, e o protetor segura os picos de energia que queimam a fonte.</p><p style="margin-top:10px"><a href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20saber%20do%20nobreak%20para%20o%20meu%20sistema" target="_blank" rel="noopener" style="color:#128C4A;font-weight:800;text-decoration:none">Quero saber →</a></p></div></div>
+      <div class="card"><img src="img/alarme.jpg" alt="Bateria da central, Segel" loading="lazy"><div class="b"><span class="pill">3 anos ou mais</span><h3>Bateria da central</h3><p>É a bateria que segura o alarme e a cerca quando falta energia. O fabricante fala em vida útil de até 5 anos, e com o calor de Belém ela vai perdendo força sem dar aviso. Testamos e trocamos antes de falhar.</p><p style="margin-top:10px"><a href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20testar%20a%20bateria%20da%20minha%20central" target="_blank" rel="noopener" style="color:#128C4A;font-weight:800;text-decoration:none">Quero saber →</a></p></div></div>
+      <div class="card"><img src="img/poster-cameras-celular.jpg" alt="HD novo ou maior, Segel" loading="lazy"><div class="b"><span class="pill">Mais dias de gravação</span><h3>HD novo ou maior</h3><p>O HD grava 24 horas por dia e é a peça que mais trabalha. Se você já procurou uma gravação e não achou, ou o seu HD tem alguns anos, conferimos a saúde dele e colocamos um maior se precisar.</p><p style="margin-top:10px"><a href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20ver%20o%20HD%20do%20meu%20gravador" target="_blank" rel="noopener" style="color:#128C4A;font-weight:800;text-decoration:none">Quero saber →</a></p></div></div>
+      <div class="card"><img src="img/supervisao.jpg" alt="Aumentar o sistema, Segel" loading="lazy"><div class="b"><span class="pill">Sem ponto cego</span><h3>Aumentar o sistema</h3><p>Quintal, lateral, portão dos fundos ou uma câmera dentro de casa para acompanhar quem você ama. Como o gravador ou a central já estão instalados, fica bem mais em conta colocar só o que falta.</p><p style="margin-top:10px"><a href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20aumentar%20o%20meu%20sistema" target="_blank" rel="noopener" style="color:#128C4A;font-weight:800;text-decoration:none">Quero saber →</a></p></div></div>
+      <div class="card"><img src="img/cerca.jpg" alt="Câmera + cerca + alarme, Segel" loading="lazy"><div class="b"><span class="pill">Proteção completa</span><h3>Câmera + cerca + alarme</h3><p>A câmera mostra quem chegou, a cerca e a concertina impedem que a pessoa entre, e o alarme avisa no celular. Quem já tem um deles ganha valor especial de cliente para completar.</p><p style="margin-top:10px"><a href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20completar%20a%20prote%C3%A7%C3%A3o%20da%20minha%20casa" target="_blank" rel="noopener" style="color:#128C4A;font-weight:800;text-decoration:none">Quero saber →</a></p></div></div>
+      <div class="card"><img src="img/hero.jpg" alt="Comércio, casa de praia ou casa dos pais, Segel" loading="lazy"><div class="b"><span class="pill">Outro endereço</span><h3>Comércio, casa de praia ou casa dos pais</h3><p>Vai abrir uma loja, mudar de casa ou quer cuidar da casa dos pais? Fazemos com o mesmo padrão que você já conhece.</p><p style="margin-top:10px"><a href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20seguran%C3%A7a%20para%20outro%20endere%C3%A7o" target="_blank" rel="noopener" style="color:#128C4A;font-weight:800;text-decoration:none">Quero saber →</a></p></div></div>
+    </div>
+    <div class="prazo" style="margin-top:22px"><b>Do jeito que você já conhece:</b>
+      <ul><li>Preço fechado, combinado antes, sem cobrar extra depois.</li><li>Teste filmado na entrega e garantia por escrito.</li><li>Instalação com supervisão do Bruno.</li><li>Antes de trocar, conferimos se a peça nova combina com o seu gravador ou central.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="bgsoft">
+  <div class="wrap">
+    <h2>Prefere não se preocupar com nada?</h2>
+    <p>No <b>Plano Segel Cuida</b> a gente revisa o seu sistema antes de dar problema, você tem prioridade na agenda e a visita de chamado sai sem taxa. Um valor pequeno por mês, sem fidelidade longa.</p>
+    <a class="btn" href="plano-de-manutencao.html">Ver como funciona o Segel Cuida</a>
+    <p style="margin-top:22px">🎁 <b>Conhece alguém que precisa?</b> Indique um amigo: se ele fechar, a revisão do seu sistema é por nossa conta. <a href="indique-e-ganhe.html" style="color:#0B2A4A;font-weight:800">Gerar meu link de indicação →</a></p>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Não sabe por onde começar?</h2>
+    <p>Mande uma foto do seu gravador, da central ou das câmeras no WhatsApp. O Bruno olha e te diz o que vale a pena melhorar primeiro, e o que ainda está ótimo do jeito que está.</p>
+    <a class="btn" href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20uma%20revis%C3%A3o%20para%20saber%20o%20que%20melhorar%20no%20meu%20sistema" target="_blank" rel="noopener">Mandar foto no WhatsApp</a><br>
+    <a class="voltar" href="/">← Voltar para o site da Segel</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Segel Sistemas de Segurança</b><br>Conjunto Satélite, Trav. WE 7, nº 235 B, Coqueiro, Belém-PA • (91) 99125-6818<br>
+    <a href="https://g.page/r/Cf5Dn7mbFta2EBM" target="_blank" rel="noopener">Ver as avaliações no Google</a>
+  </div>
+</footer>
+
+<div class="barra">
+  <a href="tel:+5591991256818">📞 Ligar</a>
+  <a class="w" href="https://wa.me/5591991256818?text=Ol%C3%A1%20Bruno%2C%20vim%20pelo%20site%20da%20Segel.%20J%C3%A1%20sou%20cliente%20e%20quero%20uma%20revis%C3%A3o%20para%20saber%20o%20que%20melhorar%20no%20meu%20sistema" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</body>
+</html>
